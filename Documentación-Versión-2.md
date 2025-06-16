@@ -8,12 +8,12 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 
 ## 🗂️ Navegación Rápida
 
-### [📋 Planificación y Análisis]
+### 📋 Planificación y Análisis
 - [Reporte General del Proyecto](https://docs.google.com/document/d/1oLM_jsbk3EmAlfksomQxQUyQdSbM3Sjw/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
 - [Historias de Usuario](https://docs.google.com/spreadsheets/d/1k_yeAHIvH4G7Fryo2T6Lr3tXCxjiboiq/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
 - [Diagramas](https://docs.google.com/document/d/1APARc-SJWjpC5pxvSEwtYoxJWLOpeTMN/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
 
-### [🎨 Diseño y UX]
+### 🎨 Diseño y UX
 - [Wireframes](https://docs.google.com/document/d/1oomejSoYhBj-pUroojbtyTwucRompvg8/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
 - [Manual de Identidad Visual](https://drive.google.com/file/d/1GTsGJjgh49JUEv_KGAuL3jFgcUUjWPz1/view?usp=sharing)
 - [Diagramas del Sistema](https://docs.google.com/document/d/1APARc-SJWjpC5pxvSEwtYoxJWLOpeTMN/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
@@ -22,16 +22,16 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 - [Documentación de Arquitectura](https://drive.google.com/file/d/16wNsRN53VlecvRJb4dwlhqCgG026O-00/view?usp=sharing)
 - [Diccionario de Datos](https://docs.google.com/spreadsheets/d/1GnOuwDoJwnriZWr5sqkECHX6NQSfBYbS/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
 
-### [📖 Manuales]
+### 📖 Manuales
 - [Manual de Usuario](https://drive.google.com/file/d/1OAv71khycREFz0AfSkPfPdqjUXbSdzIR/view?usp=sharing)
 - [Manual Técnico](https://docs.google.com/document/d/1Z7hZXspxt2boDDyRW-3VRk8qpKuN3UWr/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
 - [Manual de Identidad](https://drive.google.com/file/d/1GTsGJjgh49JUEv_KGAuL3jFgcUUjWPz1/view?usp=sharing)
 
-### [🧪 Testing y Calidad]
+### 🧪 Testing y Calidad
 - [Matriz de Pruebas y Requerimientos](https://docs.google.com/spreadsheets/d/1v_R4Gs0iNlOlYzKP6kGFvCm2strmvYMN/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
 - [Plan de Mantenimiento](https://drive.google.com/file/d/14GD798cfnAQoWXQ1zg0wCNNp0G8SbCAa/view?usp=sharing)
 
-### [📕 Presentación]
+### 📕 Presentación
 - [Carta presentación](https://drive.google.com/file/d/15Z6OFdsY3CNeFeQe-jUCaHighMTTkYwb/view?usp=sharing)
 - [Carta compromiso](pendienteee)
 
@@ -44,8 +44,8 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 | Análisis y Planificación | ✅ Completado | 100% |
 | Diseño UI/UX | ✅ Completado | 100% |
 | Arquitectura del Sistema | ✅ Completado | 100% |
-| Desarrollo | 🔄 En Progreso | 75% |
-| Testing | ⏳ Iniciado | 25% |
+| Desarrollo | ✅ Completado | 75% |
+| Testing | ✅ Completado| 80% |
 | Documentación | ✅ Completado | 95% |
 
 ---
@@ -54,7 +54,7 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 
 ```
 1. Análisis → 2. Diseño → 3. Arquitectura → 4. Desarrollo → 5. Testing → 6. Deploy
-   ✅           ✅           ✅               🔄            ⏳          ⏳
+   ✅           ✅           ✅               ✅            ✅          ✅
 ```
 
 ### Metodología Utilizada
