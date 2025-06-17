@@ -9,14 +9,13 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 ## 🗂️ Navegación Rápida
 
 ### 📋 Planificación y Análisis
-- [Reporte General del Proyecto](https://docs.google.com/document/d/1oLM_jsbk3EmAlfksomQxQUyQdSbM3Sjw/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
+- [Reporte General del Proyecto](https://drive.google.com/file/d/1c0NSWDR1c2A8l2QXAGsBZOoLPrnaH79p/view?usp=sharing)
 - [Historias de Usuario](https://docs.google.com/spreadsheets/d/1k_yeAHIvH4G7Fryo2T6Lr3tXCxjiboiq/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
-- [Diagramas](https://docs.google.com/document/d/1APARc-SJWjpC5pxvSEwtYoxJWLOpeTMN/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
 
 ### 🎨 Diseño y UX
-- [Wireframes](https://docs.google.com/document/d/1oomejSoYhBj-pUroojbtyTwucRompvg8/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
+- [Wireframes](https://drive.google.com/file/d/19LNSXsfo9AF_8HpkvGk3itAx2yYDjRpj/view?usp=sharing)
 - [Manual de Identidad Visual](https://drive.google.com/file/d/1GTsGJjgh49JUEv_KGAuL3jFgcUUjWPz1/view?usp=sharing)
-- [Diagramas del Sistema](https://docs.google.com/document/d/1APARc-SJWjpC5pxvSEwtYoxJWLOpeTMN/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
+- [Diagramas del Sistema](https://drive.google.com/file/d/1W-hHXutjQPsQtDHRsahOWyKn_zl_r1dA/view?usp=sharing)
 
 ### 🏗️ Arquitectura Técnica
 - [Documentación de Arquitectura](https://drive.google.com/file/d/16wNsRN53VlecvRJb4dwlhqCgG026O-00/view?usp=sharing)
@@ -24,7 +23,7 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 
 ### 📖 Manuales
 - [Manual de Usuario](https://drive.google.com/file/d/1OAv71khycREFz0AfSkPfPdqjUXbSdzIR/view?usp=sharing)
-- [Manual Técnico](https://docs.google.com/document/d/1Z7hZXspxt2boDDyRW-3VRk8qpKuN3UWr/edit?usp=sharing&ouid=103593889016992146107&rtpof=true&sd=true)
+- [Manual Técnico](https://drive.google.com/file/d/1OOlx45cQ5KZtI_acu_bHIPtERVdcAatC/view?usp=sharing)
 - [Manual de Identidad](https://drive.google.com/file/d/1GTsGJjgh49JUEv_KGAuL3jFgcUUjWPz1/view?usp=sharing)
 
 ### 🧪 Testing y Calidad
@@ -33,7 +32,7 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 
 ### 📕 Presentación
 - [Carta presentación](https://drive.google.com/file/d/15Z6OFdsY3CNeFeQe-jUCaHighMTTkYwb/view?usp=sharing)
-- [Carta compromiso](pendienteee)
+- [Carta compromiso](https://drive.google.com/file/d/1YQ5eYDr7xYHRBmTU1N05NNq_AfX3sdQW/view?usp=sharing)
 
 ---
 
@@ -91,19 +90,12 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 ### Acceso a Documentos
 - Todos los documentos externos requieren permisos de Google Drive
 - Para solicitar acceso, contacta al administrador del proyecto
-- Los wireframes están disponibles públicamente en Figma
+- Los wireframes están disponibles públicamente en [Figma](https://www.figma.com/design/Mpre9gbaKNdu7JnoqZZNMj/M%C3%B3vil?node-id=0-1&t=I4VIjrOG5Hi8T74s-1)
 
 ### Contribuciones
 - Las actualizaciones deben seguir el formato establecido
 - Documenta todos los cambios significativos
 - Mantén la coherencia con el estilo de la wiki
-
----
-
-## 📝 Notas Importantes
-
-> **🔐 Acceso**: Algunos documentos requieren permisos específicos de Google Drive  
-> **🔄 Actualización**: Esta wiki se actualiza regularmente durante el desarrollo 
 
 ---
 
