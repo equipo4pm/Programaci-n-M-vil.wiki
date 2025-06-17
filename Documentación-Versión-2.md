@@ -97,6 +97,8 @@ Esta wiki contiene toda la documentación técnica y funcional del desarrollo de
 - Documenta todos los cambios significativos
 - Mantén la coherencia con el estilo de la wiki
 
+### Presentación
+- [Presentación de exposición](https://drive.google.com/file/d/1T1wsDioiAl3_GjtBsb0QSgmTJc2nF8xq/view?usp=sharing)
 ---
 
 *Última actualización: Versión Final - Documentación Completa*
